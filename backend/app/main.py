@@ -17,6 +17,8 @@ from app.routers.submissions import router as submissions_router
 from app.seed_data import seed_if_needed
 
 
+import utils.transport
+import utils.session
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     client = create_client()
