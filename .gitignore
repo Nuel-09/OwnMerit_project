@@ -1,4 +1,3 @@
-.env
 .venv/
 venv/
 __pycache__/
@@ -14,7 +13,7 @@ build/
 
 # IDE
 .idea/
-.vscode/
 
 # Logs
 *.log
+config.bat
