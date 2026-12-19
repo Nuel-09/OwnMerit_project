@@ -1,0 +1,19 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node / frontend
+node_modules/
+dist/
+build/
+.next/
+.DS_Store
+
+# IDE
+.idea/
+
+# Logs
+*.log
+config.bat
